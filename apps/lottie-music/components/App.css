@@ -1,0 +1,103 @@
+@font-face {
+  font-family: "Bricolage";
+  src: url("../fonts/BricolageGrotesque-SemiBold.ttf");
+}
+
+@font-face {
+  font-family: "Instrument";
+  src: url("../fonts/InstrumentSans-Regular.ttf");
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("../fonts/GeistMono-Medium.ttf");
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* The watch shows 273 x 335 CSS px with rounded corners, so content stays
+   in the middle and away from the edges. */
+.screen {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 24px 24px 28px;
+  background: #141417;
+  color: #f3f1ec;
+  font-family: "Instrument";
+}
+
+.bars {
+  width: 64px;
+  height: 64px;
+  margin-bottom: 4px;
+}
+
+.eyebrow {
+  font-family: "Geist Mono";
+  font-size: 12px;
+  color: #8c97ff;
+}
+
+.title {
+  font-family: "Bricolage";
+  font-size: 22px;
+}
+
+.artist {
+  font-size: 14px;
+  color: #a5a39d;
+}
+
+.progress {
+  width: 224px;
+  margin-top: 14px;
+}
+
+.line {
+  height: 2px;
+  background: #2a2a32;
+}
+
+.played {
+  height: 2px;
+  background: #f3f1ec;
+}
+
+.times {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 6px;
+  font-family: "Geist Mono";
+  font-size: 12px;
+  color: #a5a39d;
+}
+
+.controls {
+  display: flex;
+  gap: 7px;
+  margin-top: 14px;
+}
+
+.control {
+  width: 70px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1d1d22;
+  border: 1px solid #2a2a32;
+  font-family: "Bricolage";
+  font-size: 17px;
+}
+
+.control.skip {
+  font-family: "Instrument";
+  font-size: 32px;
+}

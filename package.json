@@ -1,0 +1,26 @@
+{
+  "name": "@geastack/lottie-demos",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lottie demo apps for GeaStack on the ESP32-S3 AMOLED 2.06 watch.",
+  "workspaces": [
+    "apps/*"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "check": "biome check",
+    "format": "biome format --write"
+  },
+  "devDependencies": {
+    "@geastack/cli": "^0.1.146",
+    "@geastack/compiler": "^1.0.91",
+    "@geastack/geatsc-plugin-gea": "^0.1.41",
+    "@geastack/targets": "^0.2.15",
+    "typescript": "~5.9.3",
+    "@biomejs/biome": "2.5.14"
+  },
+  "dependencies": {
+    "@geastack/core": "^0.1.87",
+    "@geastack/host": "^0.1.40"
+  }
+}

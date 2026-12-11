@@ -1,0 +1,81 @@
+@font-face {
+  font-family: "Bricolage";
+  src: url("../fonts/BricolageGrotesque-SemiBold.ttf");
+}
+
+@font-face {
+  font-family: "Instrument";
+  src: url("../fonts/InstrumentSans-Regular.ttf");
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("../fonts/GeistMono-Medium.ttf");
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* The watch shows 273 x 335 CSS px with rounded corners, so content keeps
+   clear of the edges. */
+.screen {
+  width: 100vw;
+  height: 100vh;
+  padding: 16px 16px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  background: #141417;
+  color: #f3f1ec;
+  font-family: "Instrument";
+}
+
+/* The robot hops and its notes rise into the top of its box, so the mood
+   line sits under it, where the robot stands. */
+.stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.eyebrow {
+  font-family: "Geist Mono";
+  font-size: 11px;
+  color: #8c97ff;
+  margin-bottom: 8px;
+}
+
+.mood {
+  font-family: "Bricolage";
+  font-size: 20px;
+}
+
+.robot,
+.anim {
+  width: 136px;
+  height: 120px;
+}
+
+.actions {
+  width: 100%;
+  display: flex;
+  gap: 8px;
+}
+
+.action {
+  flex: 1;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1d1d22;
+  border: 1px solid #2a2a32;
+  font-size: 15px;
+}
+
+.action.on {
+  background: #2a2a32;
+}
